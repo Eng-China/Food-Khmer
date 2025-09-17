@@ -1,0 +1,66 @@
+[
+    {
+        "id":1,
+        "tetle":"មាន់ដុត",
+
+         "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrW-3mW_dnTG198eThoCC2wRNRm90EF8HARw&s",
+        "dis":"The best Khmer Food",
+        "price":10.00
+    },
+     {
+        "id":2,
+        "tetle":"បញ្ឆែវ",
+
+         "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo-RaiY0LYOHZuN4JEHKK14EOwMtdyo9_niQ&s",
+        "dis":"The best Khmer Food",
+        "price":3.00
+    },
+     {
+        "id":3,
+        "tetle":"នំបញ្ចុក",
+
+         "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHrX4avcQ3SwrP_DZEWNdlfcs-p-GSSEh43A&s",
+        "dis":"The best Khmer Food",
+        "price":2.00
+    },
+     {
+        "id":4,
+        "tetle":"ប្រហុកខ្ទិះ",
+
+         "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXBbAiPb95OPZG3Vnk11hE22U2e1CWoivsIg&s",
+        "dis":"The best Khmer Food",
+        "price":8.00
+    },
+     {
+        "id":5,
+        "tetle":"ត្រីអាំង",
+
+         "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmx974KQdKkYysB5Tmuvgq-oxBQxSqZO0OUQ&s",
+        "dis":"The best Khmer Food",
+        "price":5.00
+    },
+     {
+        "id":6,
+        "tetle":"គុយទាវ",
+
+         "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsTTqux3smw6MQ2bGIHIqQrxA4mWBw2cysog&s",
+        "dis":"The best Khmer Food",
+        "price":4.00
+    },
+     {
+        "id":7,
+        "tetle":"លតឆារ",
+
+         "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhHIn1VvOCNtlwstTIve-pzdX-mm3GpQer5Q&s",
+        "dis":"The best Khmer Food",
+        "price":2.00
+    },
+     {
+        "id":8,
+        "tetle":"សម្លកកូរ",
+
+         "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN6d4AQUdnbQwgQK3bKDUrZ5cMs-tZPrmycw&s",
+        "dis":"The best Khmer Food",
+        "price":2.50
+    }
+]
